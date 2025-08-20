@@ -412,6 +412,6 @@ Escalation Risk: {out['risk']}
 
 # Optional: quick stats tab
 with st.expander("Dataset quick statistics"):
-    df = pd.read_csv("C:/Users/ASUS/Downloads/crime_mobile_api\crime_dataset_india.csv")
+    df = pd.read_csv("crime_dataset_india.csv")
     st.write("Rows:", len(df))
     st.bar_chart(df["Crime Description"].value_counts().head(10))
